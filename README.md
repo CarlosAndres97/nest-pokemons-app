@@ -20,3 +20,9 @@ docker-compose up -d
 ## Stack usado
 - NestJS
 - MongoDB
+
+5. Ejecutar Seed
+
+```
+localhost:3000/api/v2/seed
+```
