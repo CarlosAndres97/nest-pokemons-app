@@ -21,8 +21,14 @@ docker-compose up -d
 - NestJS
 - MongoDB
 
-5. Ejecutar Seed
+5. Clonar el archivo ```.env.template``` y renombrar a ```.env```
+
+6. LLenar las variables definidas en ```.env```
+
+7. Ejecutar Seed
 
 ```
 localhost:3000/api/v2/seed
 ```
+
+8. Ejecutar en desarrollo ```yarn start:dev```
